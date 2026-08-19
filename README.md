@@ -202,9 +202,9 @@ My primary focus is on the **AI/ML side**, including machine learning systems an
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=fahad-faadi31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180">
+<img src="https://github-readme-stats.vercel.app/api?username=fahad-faadi31&show_icons=true&theme=tokyonight&hide_border=true" height="180">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fahad-faadi31&theme=tokyonight&hide_border=true" height="180">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahad-faadi31&layout=compact&theme=tokyonight&hide_border=true" height="180">
 
 </div>
 
